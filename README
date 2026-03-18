@@ -1,0 +1,90 @@
+# Remote Command Executor (Python + PyQt5)
+
+A simple client-server application that allows executing system commands remotely using Python sockets and a PyQt5 graphical interface.
+
+---
+
+## 📌 Features
+
+- TCP Client-Server communication
+- Execute system commands remotely
+- Simple and clean PyQt5 GUI (Dark Mode)
+- Real-time command output
+- Multi-threaded server (basic)
+
+---
+
+## 🛠 Technologies Used
+
+- Python
+- Socket Programming
+- Threading
+- PyQt5
+- Subprocess
+
+---
+
+## ⚙️ How It Works
+
+1. The server starts and listens for incoming connections.
+2. The client connects to the server.
+3. The server sends a command.
+4. The client executes the command using the system shell.
+5. The client sends the result back to the server.
+6. The server displays the result in the GUI.
+
+---
+
+## 🚀 Installation
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/your-username/remote-command-executor.git
+cd remote-command-executor
+
+--------------------------------------------------------
+
+
+2. Install dependencies
+
+pip install PyQt5
+
+
+--------------------------------------------------------
+
+- Usage :
+
+Step 1: Run the server (GUI)
+
+python app.py
+
+
+Step 2: Run the client
+
+python client.py
+
+
+
+-------------------------------------------------------
+
+
+- Example Commands
+Windows:
+
+dir
+whoami
+ipconfig
+
+
+Linux:
+
+ls
+whoami
+ifconfig
+
+
+
+⚠️ Disclaimer
+This project is for educational purposes only.
+Do not use it on systems without permission.
